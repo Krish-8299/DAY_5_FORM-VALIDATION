@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Form Validation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="form-box">
+
+            <div class="left-side">
+
+    <div class="left-content">
+        <h1>Welcome Back</h1>
+        <p>
+            Create modern login & signup form with real-time validation,
+            beautiful UI interactions, and premium user experience.
+        </p>
+    </div>
+
+    <div class="left-image">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1000" alt="Form UI Image">
+    </div>
+
+</div>
+
+            <div class="right-side">
+                <h2>Login Form</h2>
+
+                <form id="loginForm">
+
+                    <div class="input-group">
+                        <input type="text" id="fullname" required>
+                        <label>Full Name</label>
+                        <small class="error"></small>
+                    </div>
+
+                    <div class="input-group">
+                        <input type="text" id="username" required>
+                        <label>Username</label>
+                        <small class="error"></small>
+                    </div>
+
+                    <div class="input-group">
+                        <input type="email" id="email" required>
+                        <label>Email Address</label>
+                        <small class="error"></small>
+                    </div>
+
+                    <div class="input-group">
+                        <input type="tel" id="phone" required>
+                        <label>Phone Number</label>
+                        <small class="error"></small>
+                    </div>
+
+                    <div class="input-group">
+                        <input type="password" id="password" required>
+                        <label>Password</label>
+                        <small class="error"></small>
+                    </div>
+
+                    <div class="input-group">
+                        <input type="password" id="confirmPassword" required>
+                        <label>Confirm Password</label>
+                        <small class="error"></small>
+                    </div>
+
+                    <button type="submit">Login Now</button>
+
+                </form>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
